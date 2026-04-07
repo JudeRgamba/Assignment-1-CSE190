@@ -1,0 +1,52 @@
+[
+  {
+    "text": "We're hiring summer 2026 software engineering interns! Apply at careers.example.com — looking for CS students with Python/ML experience. DMs open!",
+    "uri": "at://did:example:1/app.bsky.feed.post/abc1",
+    "label": true
+  },
+  {
+    "text": "Just finished my internship at Google and it was honestly the best summer of my life. Learned so much about distributed systems.",
+    "uri": "at://did:example:2/app.bsky.feed.post/abc2",
+    "label": false
+  },
+  {
+    "text": "🚨 New grad SWE roles open at our startup! We're a Series B fintech hiring entry-level engineers. link in bio",
+    "uri": "at://did:example:3/app.bsky.feed.post/abc3",
+    "label": true
+  },
+  {
+    "text": "Hot take: unpaid internships should be illegal. Fight me.",
+    "uri": "at://did:example:4/app.bsky.feed.post/abc4",
+    "label": false
+  },
+  {
+    "text": "Open position: Data Science Intern (Fall 2025). Remote-friendly. Apply: jobs.example.io #hiring #internship",
+    "uri": "at://did:example:5/app.bsky.feed.post/abc5",
+    "label": true
+  },
+  {
+    "text": "My internship experience taught me more than four years of college combined",
+    "uri": "at://did:example:6/app.bsky.feed.post/abc6",
+    "label": false
+  },
+  {
+    "text": "We are hiring! PM intern role open for Spring 2026. Must have shipped at least one product. DM me or apply at the link.",
+    "uri": "at://did:example:7/app.bsky.feed.post/abc7",
+    "label": true
+  },
+  {
+    "text": "Anyone know a good recruiter for ML internships? Looking for summer 2026 referrals",
+    "uri": "at://did:example:8/app.bsky.feed.post/abc8",
+    "label": false
+  },
+  {
+    "text": "Research intern position @ AI lab — working on LLM alignment. Paid, remote. Apply before Dec 1. See thread 🧵",
+    "uri": "at://did:example:9/app.bsky.feed.post/abc9",
+    "label": true
+  },
+  {
+    "text": "just vibing on a tuesday afternoon, anyone wanna grab coffee",
+    "uri": "at://did:example:10/app.bsky.feed.post/abc10",
+    "label": false
+  }
+]
