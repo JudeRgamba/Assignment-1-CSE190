@@ -1,5 +1,10 @@
+from rich.table import Table
+from rich import box
+from eval.cost import estimate_cost
 import json
 import httpx
+from pathlib import Path
+from rich.console import Console
 
 from monitor.stages import (
     stage_basic,
@@ -10,10 +15,8 @@ from monitor.llm import (
     stage_llm_mini,
     stage_llm_full,
 )
-
 from eval.metrics import _record, _precision, _recall, _f1
-from pathlib import Path 
-from rich.console import Console
+
 console = Console()
 
 async def run_eval(gold_path: Path, use_llm: bool):
@@ -24,7 +27,7 @@ async def run_eval(gold_path: Path, use_llm: bool):
 
     stage_names = ["basic", "structural", "profanity"]
     if use_llm:
-        stage_names += ["llm-mini", "llm"]
+        stage_names += ["llm-mini", "llm-large"]
 
     stage_results = {
         s: {"tp": 0, "fp": 0, "tn": 0, "fn": 0}
@@ -71,7 +74,7 @@ async def run_eval(gold_path: Path, use_llm: bool):
                 result = await stage_llm_full(text, client)
                 survivors = result
                 n_gptoss_calls += 1
-            _record(stage_results["llm"], gold, survivors)
+            _record(stage_results["llm-large"], gold, survivors)
 
     # ── build table ───────────────────────────────────────────────
     table = Table(box=box.SIMPLE)
@@ -94,7 +97,7 @@ async def run_eval(gold_path: Path, use_llm: bool):
 
         if stage == "llm-mini":
             cumulative_cost += estimate_cost(n_mistral_calls, 0)
-        elif stage == "llm":
+        elif stage == "llm-large":
             cumulative_cost += estimate_cost(0, n_gptoss_calls)
 
         table.add_row(
